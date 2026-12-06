@@ -16,6 +16,12 @@ A REST API for tracking your job applications, secured with JWT. Register, log i
 - Tests: JWT unit tests and end-to-end API tests (MockMvc + H2)
 - Docker support (`docker compose up`)
 
+## Screenshots
+
+Swagger UI listing a user's job applications (JWT-authorized request):
+
+![Swagger UI: list applications](docs/swagger-list-applications.png)
+
 ## Tech stack
 
 Java 17, Spring Boot 3.2, Spring Security 6, JWT (jjwt), Spring Data JPA (Hibernate), MySQL, springdoc-openapi (Swagger UI), JUnit 5, MockMvc, Maven, Docker.
